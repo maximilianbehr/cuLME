@@ -1,0 +1,5 @@
+build*/
+*bin
+main
+main.cu
+thirdParty/
